@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SpoelBak - da's pas echt proper</title>
+    <!-- Gebruik Tailwind CSS voor een modern en responsive design -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        /* Voor een soepele scroll-ervaring wanneer je op de navigatie klikt */
+        html {
+            scroll-behavior: smooth;
+        }
+        /* Gebruik een schone lettertype */
+        body {
+            font-family: 'Inter', sans-serif;
+        }
+        /* Aangepaste groene tinten voor het thema */
+        .bg-green-primary { background-color: #16a085; } /* Donkerder groen */
+        .bg-green-secondary { background-color: #2ecc71; } /* Lichter groen */
+        .text-green-dark { color: #16a085; }
+        .hover\:bg-green-dark:hover { background-color: #1abc9c; }
+    </style>
+</head>
+<body class="bg-gray-100 text-gray-800">
+    
+    <!-- Header met navigatie -->
+    <header class="bg-green-primary text-white shadow-md sticky top-0 z-50">
+        <div class="container mx-auto px-6 py-4 flex flex-col md:flex-row justify-between items-center">
+            <div class="flex items-center space-x-4 mb-4 md:mb-0">
+                <h1 class="text-3xl font-bold">SpoelBak</h1>
+                <p class="text-sm font-semibold italic">"da's pas echt proper"</p>
+            </div>
+            <nav>
+                <ul class="flex flex-wrap justify-center space-x-4 sm:space-x-8">
+                    <li><a href="#home" class="hover:text-gray-200 transition-colors duration-300">Home</a></li>
+                    <li><a href="#diensten" class="hover:text-gray-200 transition-colors duration-300">Diensten</a></li>
+                    <li><a href="#tarieven" class="hover:text-gray-200 transition-colors duration-300">Tarieven</a></li>
+                    <li><a href="#reviews" class="hover:text-gray-200 transition-colors duration-300">Reviews</a></li>
+                    <li><a href="#contact" class="hover:text-gray-200 transition-colors duration-300">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main class="container mx-auto px-6 py-12">
+
+        <!-- Home Sectie -->
+        <section id="home" class="bg-white p-8 rounded-xl shadow-lg mb-12">
+            <div class="flex flex-col lg:flex-row items-center space-y-8 lg:space-y-0 lg:space-x-12">
+                <div class="lg:w-1/2">
+                    <h2 class="text-5xl font-bold text-gray-900 mb-4 leading-tight">
+                        De meest hygiënische oplossing voor uw rolcontainers.
+                    </h2>
+                    <p class="text-lg text-gray-600 mb-6">
+                        Bij SpoelBak zorgen we ervoor dat uw rolcontainer niet alleen schoon lijkt, maar ook écht schoon is. Met milieuvriendelijke methodes en de beste service, zeggen we vaarwel tegen nare geuren en bacteriën.
+                    </p>
+                    <a href="#contact" class="bg-green-primary hover:bg-green-dark text-white font-bold py-3 px-8 rounded-lg shadow-md transition-colors duration-300">
+                        Vraag een offerte aan
+                    </a>
+                </div>
+                <div class="lg:w-1/2 flex justify-center">
+                    <img src="https://placehold.co/600x400/2ecc71/ffffff?text=Uw+schone+rolcontainer" alt="Schone rolcontainer" class="rounded-lg shadow-xl">
+                </div>
+            </div>
+        </section>
+
+        <!-- Diensten Sectie -->
+        <section id="diensten" class="bg-white p-8 rounded-xl shadow-lg mb-12">
+            <h2 class="text-4xl font-bold text-center mb-10 text-green-dark">Onze Diensten</h2>
+            <div class="grid md:grid-cols-3 gap-8">
+                <div class="text-center p-6 bg-gray-50 rounded-lg shadow-sm">
+                    <img src="https://placehold.co/100x100/16a085/ffffff?text=1" alt="Reinigen" class="mx-auto mb-4">
+                    <h3 class="text-2xl font-semibold mb-2">Dieptereiniging</h3>
+                    <p class="text-gray-600">
+                        Wij reinigen uw container grondig met warm water onder hoge druk. Dit verwijdert al het hardnekkige vuil.
+                    </p>
+                </div>
+                <div class="text-center p-6 bg-gray-50 rounded-lg shadow-sm">
+                    <img src="https://placehold.co/100x100/16a085/ffffff?text=2" alt="Desinfecteren" class="mx-auto mb-4">
+                    <h3 class="text-2xl font-semibold mb-2">Desinfecteren</h3>
+                    <p class="text-gray-600">
+                        Na de reiniging desinfecteren we de container om bacteriën, virussen en andere micro-organismen te doden.
+                    </p>
+                </div>
+                <div class="text-center p-6 bg-gray-50 rounded-lg shadow-sm">
+                    <img src="https://placehold.co/100x100/16a085/ffffff?text=3" alt="Milieuvriendelijk" class="mx-auto mb-4">
+                    <h3 class="text-2xl font-semibold mb-2">Milieuvriendelijk</h3>
+                    <p class="text-gray-600">
+                        We werken uitsluitend met biologisch afbreekbare reinigingsmiddelen die veilig zijn voor mens en milieu.
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Tarieven Sectie -->
+        <section id="tarieven" class="bg-white p-8 rounded-xl shadow-lg mb-12">
+            <h2 class="text-4xl font-bold text-center mb-10 text-green-dark">Onze Flexibele Tarieven</h2>
+            <p class="text-center text-gray-600 mb-8">Kies het tarief dat het beste bij u past en geniet van een schone container!</p>
+            <div class="grid md:grid-cols-3 gap-8 items-start">
+                <!-- Eenmalig tarief -->
+                <div class="bg-gray-50 p-6 rounded-lg shadow-sm text-center">
+                    <h3 class="text-2xl font-semibold mb-2">Eenmalig Probeerbeurt</h3>
+                    <p class="text-5xl font-bold text-green-primary mb-4">&euro;25</p>
+                    <p class="text-gray-600 mb-4">
+                        Probeer onze service eenmalig uit. Bent u tevreden, dan krijgt u een cadeaubon van &euro;10 voor uw volgende aankoop. Ontevreden? Dan krijgt u &euro;10 van de prijs terug.
+                    </p>
+                    <a href="#contact" class="bg-gray-200 text-gray-800 hover:bg-gray-300 font-bold py-2 px-6 rounded-lg transition-colors duration-300">
+                        Nu Proberen
+                    </a>
+                </div>
+                <!-- 5-Beurtenkaart -->
+                <div class="bg-green-secondary text-white p-6 rounded-lg shadow-lg text-center">
+                    <h3 class="text-2xl font-semibold mb-2">5-Beurtenkaart</h3>
+                    <p class="text-5xl font-bold mb-4">&euro;70</p>
+                    <p class="text-lg font-bold mb-2">(&euro;14 per beurt)</p>
+                    <p class="mb-4">
+                        Handige beurtenkaart met stickers voor op uw container. Zet een kruisje op de sticker als u een poetsbeurt wilt!
+                    </p>
+                    <a href="#contact" class="bg-white text-green-secondary hover:bg-gray-200 font-bold py-2 px-6 rounded-lg transition-colors duration-300">
+                        Bestel nu
+                    </a>
+                </div>
+                <!-- 10-Beurtenkaart -->
+                <div class="bg-gray-50 p-6 rounded-lg shadow-sm text-center">
+                    <h3 class="text-2xl font-semibold mb-2">10-Beurtenkaart</h3>
+                    <p class="text-5xl font-bold text-green-primary mb-4">&euro;90</p>
+                    <p class="text-lg font-bold mb-2">(&euro;9 per beurt)</p>
+                    <p class="mb-4">
+                        Onze beste deal voor regelmatige reiniging. Krijg stickers voor 10 poetsbeurten en bespaar!
+                    </p>
+                    <a href="#contact" class="bg-gray-200 text-gray-800 hover:bg-gray-300 font-bold py-2 px-6 rounded-lg transition-colors duration-300">
+                        Bestel nu
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Reviews Sectie -->
+        <section id="reviews" class="bg-white p-8 rounded-xl shadow-lg mb-12">
+            <h2 class="text-4xl font-bold text-center mb-10 text-green-dark">Klantbeoordelingen</h2>
+            <div class="max-w-4xl mx-auto space-y-8">
+                <!-- Opmerking over de functionaliteit -->
+                <p class="text-center text-sm italic text-gray-500">
+                    Dit zijn voorbeelden om de lay-out te tonen. Voor een werkend reviewsysteem dat berichten opslaat, is een back-end (server) nodig.
+                </p>
+
+                <!-- Review 1 -->
+                <div class="bg-gray-50 p-6 rounded-lg shadow-sm">
+                    <p class="text-gray-600 italic mb-4">"Mijn container ruikt weer fris! De service is snel en professioneel. Zeker een aanrader!"</p>
+                    <p class="font-bold">- Jan V.</p>
+                </div>
+
+                <!-- Review 2 -->
+                <div class="bg-gray-50 p-6 rounded-lg shadow-sm">
+                    <p class="text-gray-600 italic mb-4">"Eindelijk een oplossing voor die vieze geur. De 10-beurtenkaart is een topdeal. Blijf zo doorgaan SpoelBak!"</p>
+                    <p class="font-bold">- Marie-Anne D.</p>
+                </div>
+
+                <!-- Review 3 -->
+                <div class="bg-gray-50 p-6 rounded-lg shadow-sm">
+                    <p class="text-gray-600 italic mb-4">"Snelle, vlekkeloze service. Geen gedoe meer met zelf schoonmaken. Ik ben fan!"</p>
+                    <p class="font-bold">- Pieter S.</p>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- Contact Sectie -->
+        <section id="contact" class="bg-white p-8 rounded-xl shadow-lg mb-12">
+            <h2 class="text-4xl font-bold text-center mb-10 text-green-dark">Neem Contact Op</h2>
+            <div class="max-w-xl mx-auto">
+                <div class="mb-8 text-center">
+                    <p class="mb-2"><strong>Telefoon:</strong> 
+                        <a href="tel:0476234390" class="text-green-primary hover:underline">0476 23 43 90</a>
+                    </p>
+                    <p><strong>E-mail:</strong> 
+                        <a href="mailto:spoelbakreiniging@gmail.be" class="text-green-primary hover:underline">spoelbakreiniging@gmail.be</a>
+                    </p>
+                </div>
+                <form id="contactForm" class="space-y-4">
+                    <div>
+                        <label for="naam" class="block text-sm font-semibold mb-1">Naam:</label>
+                        <input type="text" id="naam" name="naam" class="w-full p-3 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-green-primary" required>
+                    </div>
+                    <div>
+                        <label for="email" class="block text-sm font-semibold mb-1">E-mailadres:</label>
+                        <input type="email" id="email" name="email" class="w-full p-3 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-green-primary" required>
+                    </div>
+                    <div>
+                        <label for="telefoon" class="block text-sm font-semibold mb-1">Telefoonnummer:</label>
+                        <input type="tel" id="telefoon" name="telefoon" class="w-full p-3 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-green-primary">
+                    </div>
+                    <div>
+                        <label for="bericht" class="block text-sm font-semibold mb-1">Uw bericht:</label>
+                        <textarea id="bericht" name="bericht" rows="5" class="w-full p-3 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-green-primary" required></textarea>
+                    </div>
+                    <button type="submit" class="w-full bg-green-primary hover:bg-green-dark text-white font-bold py-3 px-6 rounded-lg transition-colors duration-300">
+                        Verstuur Bericht
+                    </button>
+                    <!-- De volgende div zal een bericht tonen na het versturen van het formulier -->
+                    <div id="form-message" class="mt-4 text-center text-green-dark font-bold hidden"></div>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-gray-800 text-gray-300 text-center py-6">
+        <div class="container mx-auto px-6">
+            <p>&copy; 2025 SpoelBak. Alle rechten voorbehouden.</p>
+            <!-- Instagram knop onderaan de pagina -->
+            <a href="https://www.instagram.com/spoelbak" target="_blank" rel="noopener noreferrer" class="inline-block mt-4 bg-green-secondary text-white font-bold py-3 px-6 rounded-lg shadow-md hover:bg-green-dark transition-colors duration-300">
+                Volg ons op Instagram
+            </a>
+        </div>
+    </footer>
+    
+    <!-- JavaScript voor de interactie van het contactformulier -->
+    <script>
+        document.getElementById('contactForm').addEventListener('submit', function(event) {
+            // Voorkomt dat de pagina herlaadt
+            event.preventDefault();
+
+            // Simuleer een succesvolle verzending.
+            // Dit bericht wordt getoond aan de gebruiker.
+            const messageDiv = document.getElementById('form-message');
+            messageDiv.textContent = 'Bedankt voor uw bericht! We nemen spoedig contact met u op.';
+            messageDiv.classList.remove('hidden');
+
+            // Formulier resetten
+            this.reset();
+        });
+    </script>
+</body>
+</html>
